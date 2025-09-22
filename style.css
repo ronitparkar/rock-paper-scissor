@@ -1,0 +1,11 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+* {
+  position: absolute !important;
+  place-self: anchor-center !important;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 30px;
+}
